@@ -19,9 +19,9 @@ int main()
     {
         for(j=i+1;j<MAX;j++)
         {
-            if(arr[i]+arr[j]=key)
+            if(arr[i]+arr[j]==key)
             {
-            printf("the target value is the sum of %d and %d located at %d and %d position of the array resp.",arr[i],arr[j],i,j);
+            printf("\nThe target value is the sum of %d and %d located at %d and %d position of the array resp.",arr[i],arr[j],i,j);
             }
         }
     }
